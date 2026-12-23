@@ -1,0 +1,8 @@
+{
+  "name": "grocery-price-intelligence",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": { "test": "node --test", "collect": "node scripts/collect-prices.js" }
+}

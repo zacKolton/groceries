@@ -1,0 +1,28 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*service-account*.json
+*credentials*.json
+.dev.vars
+.dev.vars.*
+
+# Local Cloudflare state and assembled deployment files
+.wrangler/
+.generated/
+
+# Dependencies and temporary files
+node_modules/
+*.log
+*.tmp
+.tmp/
+tmp/
+.DS_Store
+._*
+._.*
+# Local price database
+data/*.sqlite*

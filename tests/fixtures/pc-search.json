@@ -1,0 +1,8 @@
+{
+  "results": [
+    { "code": "21239130_EA", "name": "Ultrapur Ultra-Filtered Chocolate Milk 1%", "brand": "Lactantia", "packageSize": "1.5 l", "sponsored": false, "prices": { "price": { "value": 6.00, "unit": "ea", "quantity": 1, "type": "SPECIAL" }, "memberOnlyPrice": null } },
+    { "code": "advertisement", "name": "Advertisement", "sponsored": true, "prices": { "price": { "value": 2, "unit": "ea", "quantity": 1, "type": "REGULAR" } } },
+    { "code": "multi", "name": "Multi offer", "sponsored": false, "prices": { "price": { "value": 7, "unit": "ea", "quantity": 2, "type": "REGULAR" } } }
+  ],
+  "pagination": { "pageNumber": 0, "pageSize": 2, "totalResults": 2 }
+}

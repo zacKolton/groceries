@@ -1,0 +1,7 @@
+# FreshCo
+
+Website: https://www.freshco.com/. Verified on **2026-12-22, Winnipeg time**, for FreshCo Pembina & McGillivray `8955`. Search, product lookup, and store discovery work from Node without a browser or account.
+
+FreshCo is a separate retailer in the registry and stored observations. It uses the same product and store indexes and response format as Safeway and Sobeys. The shared implementation is in `src/retailers/safeway`; the [Safeway specification](../safeway/specification.md) describes the request bodies and price normalization. FreshCo requests use `Referer: https://www.freshco.com/` and the search-only client identifier published by FreshCo's website; `FRESHCO_PUBLIC_SEARCH_KEY` can override it. Store validation and store searches require the `FreshCo` banner, and returned product records must match the requested store ID. The search service and identifier may change.
+
+On 2026-12-22, search and product lookup for store `8955` returned Dempster's Everything Bagels 6 Pack 450 g (`302876_EA`) at an advertised public price of $3.49, with a $4.69 base price. The displayed promotion and base price were also checked on FreshCo's [bagel category page](https://www.freshco.com/products/category/Bread__%26__Bakery/Bagels) with that store selected. Store discovery returned seven Winnipeg FreshCo locations. Prices are online observations, not guarantees of availability or checkout prices. Member, multi-buy, and other conditional offers are handled as described in the shared specification.

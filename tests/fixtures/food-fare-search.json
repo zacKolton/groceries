@@ -1,0 +1,7 @@
+{ "code": 0, "totalCount": 5, "items": [
+  { "id": "INV-1000-31362", "name": "MILK BANANA", "brand": "MILK 2 GO", "size": "473 ML", "actualPrice": 2.99, "actualPriceDivider": 1 },
+  { "id": "INV-1000-22424", "name": "FROZEN PIE BEEF", "brand": "MITCHELLS", "size": "190 GR", "actualPrice": 5, "actualPriceDivider": 2, "suggestedPrice": 2.99 },
+  { "id": "INV-1000-39059", "name": "BANANAS FRESH BUNCHES", "actualPrice": 2.62, "actualPriceDivider": 1, "suggestedPrice": 2.62, "weightProfile": { "abbrv": "kg" } },
+  { "id": "missing", "name": "MISSING PRICE", "actualPriceDivider": 0 },
+  { "id": "bad-divider", "name": "MISSING DIVIDER", "actualPrice": 5 }
+] }
